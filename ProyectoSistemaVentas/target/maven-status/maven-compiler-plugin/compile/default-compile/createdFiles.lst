@@ -1,0 +1,15 @@
+controlador\RegistroServlet.class
+Pruebas\LoginTest.class
+Api\LogoutAPI.class
+Api\LoginAPI.class
+Util\Conexion.class
+controlador\LogoutServlet.class
+Api\LoginAPI$1LoginRequest.class
+Api\RegistroAPI.class
+com\mycompany\proyectosistemaventas\JakartaEE10Resource.class
+Pruebas\TestConexion.class
+Pruebas\TestInsert.class
+com\mycompany\proyectosistemaventas\resources\JakartaEE10Resource.class
+modelo\Usuario.class
+Dao\UsuarioDAO.class
+controlador\LoginServlet.class
